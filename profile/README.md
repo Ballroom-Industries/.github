@@ -13,5 +13,5 @@ Ballroom Industries builds declarative, policy-fenced cloud foundations and prag
 | Pillar | Scope | Outcome |
 | :--- | :--- | :--- |
 | **01 · Audit** | Cloud Cost & Architecture Audits (1–2 Weeks) | Evidence-backed snapshot of spend, topology, and risk—turned into a prioritized chart for a new course. |
-| **02 · Build** | Infrastructure as Code & CI/CD Foundations | Declarative, policy-fenced foundations across compute, networking, data, and identity—with clean CI/CD, ephemeral previews, and secret hygiene. |
+| **02 · Build** | Infrastructure as Code & CI/CD Foundations | Declarative, policy-fenced foundations across compute, networking, data, and identity—with clean CI/CD, ephemeral and persistent environments, and secret hygiene. |
 | **03 · Sustain** | Fractional Platform / Cloud Engineering | Ongoing upkeep, drift correction, and incident-to-guardrail learning so domain experts stay focused on their work. |
