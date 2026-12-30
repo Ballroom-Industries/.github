@@ -4,6 +4,8 @@
 
 Ballroom Industries builds declarative, policy-fenced cloud foundations and pragmatic platform engineering—fixing the exact layer where leverage leaks without adding permanent headcount before the business justifies it.
 
+> Everyone knows AI is part of the room. We do not hide the orchestration behind smoke and mirrors; we show the discipline that makes it safe to rely on.
+
 **Site:** [ballroomindustries.ca](https://ballroomindustries.ca) · **Contact:** [hello@ballroomindustries.ca](mailto:hello@ballroomindustries.ca)
 
 ---
