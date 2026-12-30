@@ -1,0 +1,17 @@
+# Ballroom Industries
+
+**Choreography for what repeats. Improvisation when the room shifts.**
+
+Ballroom Industries builds declarative, policy-fenced cloud foundations and pragmatic platform engineering—fixing the exact layer where leverage leaks without adding permanent headcount before the business justifies it.
+
+**Site:** [ballroomindustries.ca](https://ballroomindustries.ca) · **Contact:** [hello@ballroomindustries.ca](mailto:hello@ballroomindustries.ca)
+
+---
+
+## The Three Pillars
+
+| Pillar | Scope | Outcome |
+| :--- | :--- | :--- |
+| **01 · Audit** | Cloud Cost & Architecture Audits (1–2 Weeks) | Evidence-backed snapshot of spend, topology, and risk—turned into a prioritized chart for a new course. |
+| **02 · Build** | Infrastructure as Code & CI/CD Foundations | Boring, declarative, policy-fenced Terraform/IaC, Kubernetes, GitOps, ephemeral previews, and secret hygiene. |
+| **03 · Sustain** | Fractional Platform / Cloud Engineering | Ongoing upkeep, drift correction, and incident-to-guardrail learning so domain experts stay focused on their work. |
